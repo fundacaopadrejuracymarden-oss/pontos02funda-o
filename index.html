@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Fundação Juracy Marden - Registro de Ponto</title>
+<style>
+body { font-family: Arial, sans-serif; margin:0; background:#f4f6f8; }
+header { background:#0b3c5d; color:white; padding:10px; display:flex; align-items:center; justify-content:space-between; }
+header img { height:60px; }
+.center { text-align:center; }
+main { padding:20px; }
+.card { background:white; padding:20px; border-radius:8px; max-width:900px; margin:auto; }
+input, select, button { padding:8px; margin:5px 0; width:100%; }
+button { background:#0b3c5d; color:white; border:none; cursor:pointer; }
+footer { text-align:center; padding:10px; font-size:12px; color:#555; }
+</style>
+<script>
+function atualizarHora(){
+  const agora = new Date();
+  document.getElementById("hora").innerText = agora.toLocaleTimeString();
+  document.getElementById("data").innerText = agora.toLocaleDateString();
+}
+setInterval(atualizarHora,1000);
+</script>
+</head>
+<body onload="atualizarHora()">
+
+<header>
+  <img src="bahia.png">
+  <div class="center">
+    <img src="brasao.png"><br>
+    <strong>FUNDAÇÃO JURACY MARDEN</strong><br>
+    Presidente: Sizínio Antônio de Carvalho Filho<br>
+    <span id="data"></span> - <span id="hora"></span>
+  </div>
+  <img src="itambe.png">
+</header>
+
+<main>
+<div class="card">
+<h2>Registro de Ponto</h2>
+<input placeholder="Nome completo">
+<input placeholder="Matrícula">
+<input placeholder="Cargo">
+<select>
+<option>Entrada</option>
+<option>Saída</option>
+</select>
+<textarea placeholder="Observação"></textarea>
+<button>Registrar</button>
+</div>
+
+<br>
+
+<div class="card">
+<h2>Área Administrativa</h2>
+<input placeholder="Matrícula">
+<input type="password" placeholder="Senha">
+<button>Acessar</button>
+<p><strong>Matrículas padrão:</strong><br>
+Presidente: 0001 / senha: presidente123<br>
+Administrador: 0002 / senha: admin123<br>
+Auxiliar: 0003 / senha: auxiliar123
+</p>
+</div>
+</main>
+
+<footer>
+Sistema Oficial - Fundação Juracy Marden
+</footer>
+
+</body>
+</html>
